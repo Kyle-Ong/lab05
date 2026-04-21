@@ -9,7 +9,7 @@ a{color: black;}
 header {border-bottom: 2px solid black;}
 #para1 {font-style: italic;}
 h2 {color: green;}
-#Headings {color: red;}
+#Headings {color: #F7DD7D;}
 span {color: orange;}
 table, th, td {
     border-style: double;
